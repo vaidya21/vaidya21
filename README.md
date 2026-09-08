@@ -1,6 +1,6 @@
 ## Hi there 👋 I am Vaidyanath Soni
 
-I am a final-year Electronics and Communication Engineering student at MMMUT with a strong mathematical foundation, deeply passionate about extracting actionable insights from raw data. 
+I am a final-year Electronics and Communication Engineering student at Madan Mohan Malaviya University of Technology, Gorakhpur with a strong mathematical foundation, deeply passionate about extracting actionable insights from raw data. 
 
 Currently, I have built a solid foundation in Data Manipulation and Visualization. I am proficient in Python and its core analytical libraries (NumPy, Pandas, Matplotlib, Seaborn). I enjoy cleaning messy datasets, wrangling data efficiently, and turning complex numbers into clear, visual stories. 
 
