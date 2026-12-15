@@ -2,9 +2,19 @@
 
 I am a final-year Electronics and Communication Engineering student at Madan Mohan Malaviya University of Technology, Gorakhpur with a strong mathematical foundation, deeply passionate about extracting actionable insights from raw data. 
 
-Currently, I have built a solid foundation in Data Manipulation and Visualization. I am proficient in Python and its core analytical libraries (NumPy, Pandas, Matplotlib, Seaborn). I enjoy cleaning messy datasets, wrangling data efficiently, and turning complex numbers into clear, visual stories. 
+Over the past year, I have built a strong foundation in data analysis, classical Machine Learning, and Generative AI workflows—completing an applied Machine Learning internship and deploying end-to-end web apps with real-world accuracy metrics.
 
-I am continuously upskilling and expanding my technical toolkit to build end-to-end analytical pipelines. I am always open to connecting with fellow data enthusiasts, mentors, and industry professionals to learn and grow.
+What I’ve Built & Worked On:
+
+• House Price Prediction App (Deployed on Render): Trained on 2,000+ Indian housing records achieving ~97.4% R² accuracy with real-time Lakhs/Crores valuation.
+
+• Email & SMS Spam Classifier (Deployed on Streamlit): Built an NLP pipeline (NLTK + TF-IDF + Naive Bayes) hitting 97.1% accuracy and 100% precision.
+
+• GenAI & RAG Pipelines: Building LLM-powered workflows using LangChain, embeddings, Chroma vector stores, semantic splitters, and FastAPI.
+
+Core Stack: Python (NumPy, Pandas, Scikit-Learn) | MySQL | LangChain | FastAPI & Pydantic | Git & GitHub
+
+Currently looking for paid ML / Data Science / GenAI internships where I can ship production-ready models. Open to connecting—feel free to reach out!
 
 ---
 
@@ -13,11 +23,11 @@ I am continuously upskilling and expanding my technical toolkit to build end-to-
 ```python
 developer_profile = {
     "username": "vaidya21",
-    "status": "Diving deep into Machine Learning 🧠",
-    "languages": ["Python", "C++", "HTML5", "CSS3", "JavaScript"],
-    "frameworks": ["NumPy", "Pandas", "Matplotlib", "Seaborn", "Scikit-Learn"],
+    "status": "Diving deep into AI Agents 🧠",
+    "languages": ["Python", "HTML5", "CSS3", "JavaScript"],
+    "frameworks": ["NumPy", "Pandas", "Matplotlib", "Seaborn", "Scikit-Learn", "LangChain", "FastAPI", "Pydantic", "Streamlit"],
     "tools": ["Git/GitHub", "VS Code", "MySQL Workbench", "Jupyter Notebook", "Google Colab"],
-    "current_focus": "Mastering ML, with a roadmap towards Deep Learning, GenAI & Agentic AI 🚀"
+    "current_focus": "Building and Deploying RAG systems and AI Agents"
 }
 
 def execute_workspace():
@@ -29,7 +39,7 @@ execute_workspace()
 ### 📫 Connect with me
 
 <p align="left">
-  <a href="https://linkedin.com/in/vaidyanath-soni-5a4987271" target="_blank">
+  <a href="https://linkedin.com/in/vaidyanath-soni" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:vaidya1182@gmail.com">
